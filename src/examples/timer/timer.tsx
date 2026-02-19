@@ -73,7 +73,9 @@ export const Timer: React.VFC<TimerProps> = (props) => {
           </Button>
         )}
 
-        <Button variant="text" color="secondary" onClick={() => reset()}>Reset</Button>
+        <Button variant="text" color="secondary" onClick={() => reset()}>
+          Reset
+        </Button>
       </Stack>
     </Box>
   )

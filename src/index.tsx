@@ -7,8 +7,10 @@ import { ThemeProvider } from '@mui/material/styles'
 import { CssBaseline, Typography } from '@mui/material'
 import theme from './common/theme'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
-import { TimerLab } from './examples/timer'
+import { TimerLab } from './labs/timer'
 import { WordleLab } from './examples/wordle'
+import { WordleLabTest } from './labs/wordle'
+
 // import theme from '@common/theme'
 
 const NoMatch: React.VFC = () => {
@@ -23,18 +25,13 @@ ReactDOM.render(
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<App />}>
-            <Route path="/labs/timer" element={<TimerLab/>}>
-
-            </Route>
-            <Route path="/labs/wordle" element={<WordleLab/>}>
-  
-            </Route>
+            <Route path="/labs/timer" element={<TimerLab />}></Route>
+            <Route path="/labs/wordle" element={<WordleLab />}></Route>
+            <Route path="/labs/wordle-test" element={<WordleLabTest />}></Route>
             <Route path="*" element={<NoMatch />} />
           </Route>
         </Routes>
-        
       </BrowserRouter>
-      
     </ThemeProvider>
   </React.StrictMode>,
   document.getElementById('root')

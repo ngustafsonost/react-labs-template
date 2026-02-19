@@ -38,9 +38,11 @@ export const GameTile: React.VFC<Props> = (props) => {
     <Box
       sx={{
         color: '#fff',
-        flex: 'none',
+        display: 'flex',
+        alignItems: 'center', // Vertical centering
+        justifyContent: 'center', // Horizontal centering
         textTransform: 'uppercase',
-        margin: '8px',
+        margin: '4px',
         width: 64,
         height: 64,
         border: 2,

@@ -10,7 +10,14 @@ export const GameBoard: React.FC = (props) => {
   const { children } = props
 
   return (
-    <BoardContainer sx={{ display: 'flex', flexDirection: 'column' }}>
+    <BoardContainer
+      sx={{
+        display: 'flex',
+        flexDirection: 'column',
+        alignContent: 'center',
+        alignItems: 'center',
+      }}
+    >
       {children}
     </BoardContainer>
   )

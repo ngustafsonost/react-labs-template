@@ -9,4 +9,5 @@ export interface UseTimer {
   pause: () => void
   start: () => void
   reset: () => void
+  isActive: boolean
 }

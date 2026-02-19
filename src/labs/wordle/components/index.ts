@@ -1,3 +1,5 @@
 export * from './GameTile'
 export * from './GameRow'
 export * from './GameBoard'
+export * from './Alerts'
+export * from './WordleGame'
