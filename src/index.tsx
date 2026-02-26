@@ -8,6 +8,7 @@ import { CssBaseline, Typography } from '@mui/material'
 import theme from './common/theme'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import { TimerLab } from './labs/timer'
+import { MusicPlayerLab } from './labs/music-player'
 import { WordleLab } from './examples/wordle'
 import { WordleLabTest } from './labs/wordle'
 
@@ -28,6 +29,7 @@ ReactDOM.render(
             <Route path="/labs/timer" element={<TimerLab />}></Route>
             <Route path="/labs/wordle" element={<WordleLab />}></Route>
             <Route path="/labs/wordle-test" element={<WordleLabTest />}></Route>
+            <Route path="/labs/music-player" element={<MusicPlayerLab />}></Route>
             <Route path="*" element={<NoMatch />} />
           </Route>
         </Routes>

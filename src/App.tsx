@@ -39,6 +39,9 @@ function App() {
         <Button variant="outlined" href="/labs/wordle-test">
           Wordle Lab Test
         </Button>
+        <Button variant="outlined" href="/labs/music-player">
+          Music Player Lab
+        </Button>
       </Stack>
 
       <QueryClientProvider client={queryClient}>

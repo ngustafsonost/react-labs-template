@@ -1,0 +1,6 @@
+export const DARK_BG = '#121212'
+export const CARD_BG = '#1e1e1e'
+export const CARD_HOVER_BG = '#2a2a2a'
+export const ACCENT = '#1DB954'
+export const TEXT_PRIMARY = '#ffffff'
+export const TEXT_SECONDARY = '#b3b3b3'
